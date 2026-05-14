@@ -1,0 +1,80 @@
+body {
+  margin: 0;
+  padding: 20px;
+  font-family: Arial, sans-serif;
+  background: #f2e9d8;
+  color: #4b3a2a;
+}
+
+h1, h2 {
+  color: #5a3e2b;
+}
+
+input, select, button {
+  padding: 8px;
+  border-radius: 4px;
+  border: 1px solid #c3ad90;
+  margin: 4px 0;
+  font-size: 14px;
+}
+
+button {
+  background: #8d6e54;
+  color: #fff;
+  border: none;
+  cursor: pointer;
+}
+
+button:hover {
+  background: #6f523c;
+}
+
+.table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 10px;
+  background: #fff;
+}
+
+.table th, .table td {
+  padding: 8px;
+  border-bottom: 1px solid #dcc6aa;
+}
+
+.table th {
+  background: #b8906a;
+  color: white;
+}
+
+.top-bar {
+  margin-bottom: 15px;
+}
+
+.top-bar input {
+  width: 220px;
+  margin-right: 6px;
+}
+
+.top-bar select {
+  margin-right: 6px;
+}
+
+.action-btns button {
+  margin-right: 4px;
+}
+
+.form-row {
+  display: flex;
+  gap: 8px;
+  margin-bottom: 6px;
+}
+
+.form-row input, .form-row select {
+  flex: 1;
+}
+
+#msg {
+  margin-top: 8px;
+  color: #5a3e2b;
+  font-weight: bold;
+}

@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="UTF-8">
+  <title>Create Event</title>
+  <link rel="stylesheet" href="style.css">
+  <script defer src="js/api.js"></script>
+  <script defer src="js/create.js"></script>
+</head>
+<body>
+
+<h1>Create Event</h1>
+
+<div class="form-row">
+  <input id="EventID" placeholder="Event ID (e.g. E010)">
+  <input id="EventName" placeholder="Event Name">
+</div>
+
+<div class="form-row">
+  <input id="EventDate" type="date">
+  <input id="Quota" type="number" placeholder="Quota">
+  <input id="Cost" type="number" placeholder="Cost">
+</div>
+
+<div class="form-row">
+  <input id="Description" placeholder="Description">
+</div>
+
+<div class="form-row">
+  <select id="DivisionID">
+  <option value="">Select Division</option>
+</select>
+
+<select id="VenueID">
+  <option value="">Select Venue</option>
+</select>
+  <select id="Status">
+    <option value="Upcoming">Upcoming</option>
+    <option value="Ongoing">Ongoing</option>
+    <option value="Expired">Expired</option>
+  </select>
+</div>
+
+<button id="btnCreate">Create</button>
+<button onclick="location.href='index.html'">Back</button>
+
+<p id="msg"></p>
+
+</body>
+</html>

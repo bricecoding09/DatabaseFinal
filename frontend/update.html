@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="UTF-8">
+  <title>Update Event</title>
+  <link rel="stylesheet" href="style.css">
+  <script defer src="js/api.js"></script>
+  <script defer src="js/update.js"></script>
+</head>
+<body>
+
+<h1>Update Event</h1>
+
+<div class="form-row">
+  <input id="EventID" readonly>
+  <input id="EventName">
+</div>
+
+<div class="form-row">
+  <input id="EventDate" type="date">
+  <input id="Quota" type="number">
+  <input id="Cost" type="number">
+</div>
+
+<div class="form-row">
+  <input id="Description">
+</div>
+
+<div class="form-row">
+  <select id="DivisionID">
+  <option value="">Select Division</option>
+</select>
+
+<select id="VenueID">
+  <option value="">Select Venue</option>
+</select>
+
+  <select id="Status">
+    <option value="Upcoming">Upcoming</option>
+    <option value="Ongoing">Ongoing</option>
+    <option value="Expired">Expired</option>
+  </select>
+</div>
+
+<button id="btnSave">Save</button>
+<button onclick="location.href='index.html'">Back</button>
+
+<p id="msg"></p>
+
+</body>
+</html>

@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="UTF-8">
+  <title>Committee Event System</title>
+  <link rel="stylesheet" href="style.css">
+  <script defer src="js/api.js"></script>
+  <script defer src="js/dashboard.js"></script>
+</head>
+<body>
+
+  <!-- Event Details Modal -->
+<div id="detailModal" class="modal" style="
+    display:none;
+    position: fixed;
+    top: 0; left: 0;
+    width: 100%; height: 100%;
+    background: rgba(0,0,0,0.4);
+">
+  <div style="
+      background:#fff;
+      width: 350px;
+      margin: 120px auto;
+      padding: 20px;
+      border-radius: 8px;
+      color:#4b3a2a;
+  ">
+      <h3 style="margin-top:0;">Event Details</h3>
+
+      <p><b>Quota:</b> <span id="dQuota"></span></p>
+      <p><b>Cost:</b> <span id="dCost"></span></p>
+      <p><b>Description:</b></p>
+      <p id="dDesc" style="white-space:pre-wrap; margin-top:-5px;"></p>
+
+      <button onclick="closeDetails()">Close</button>
+  </div>
+</div>
+
+
+<h1>Committee Event System</h1>
+
+<div class="top-bar">
+  <input id="search" placeholder="Search events...">
+  <select id="filter">
+    <option value="">All</option>
+    <option value="Upcoming">Upcoming</option>
+    <option value="Ongoing">Ongoing</option>
+    <option value="Expired">Expired</option>
+  </select>
+  <button onclick="loadEvents()">Search</button>
+  <button onclick="location.href='create.html'">+ New Event</button>
+</div>
+
+<h2>Event List</h2>
+<table class="table" id="eventTable">
+  <thead>
+    <tr>
+      <th>ID</th>
+      <th>Name</th>
+      <th>Date</th>
+      <th>Division</th>
+      <th>Venue</th>
+      <th>Status</th>
+      <th>Action</th>
+    </tr>
+  </thead>
+  <tbody></tbody>
+</table>
+
+<h2>Activity History</h2>
+<button onclick="openHistoryView()">View History </button>
+
+<table class="table" id="historyTable">
+  <thead>
+    <tr>
+      <th>Event</th>
+      <th>Action</th>
+      <th>Date</th>
+      <th>Detail</th>
+    </tr>
+  </thead>
+  <tbody></tbody>
+</table>
+<div id="historyViewModal" class="modal" style="
+    display:none; position:fixed;
+    top:0; left:0; right:0; bottom:0;
+    background:rgba(0,0,0,0.3);
+    align-items:center; justify-content:center;">
+  
+  <div style="background:#fff; width:500px; padding:20px; border-radius:8px;">
+    <h3 style="margin-top:0;color:#5a3e2b;">History Summary (From VIEW)</h3>
+
+    <table class="table">
+      <thead>
+        <tr>
+          <th>History ID</th>
+          <th>Event ID</th>
+          <th>Action</th>
+          <th>Date</th>
+          <th>Detail</th>
+        </tr>
+      </thead>
+      <tbody id="historyViewBody"></tbody>
+    </table>
+
+    <button onclick="closeHistoryView()">Close</button>
+  </div>
+</div>
+
+</body>
+</html>
